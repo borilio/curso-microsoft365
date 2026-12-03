@@ -2,7 +2,7 @@
     "nombreCurso": "Microsoft 365",
     "preset": "MiPresetEmerald",
     "defaultThemeId": "typora",
-    "temasDisponibles": ["github-light", "github-sepia", "typora", "github-dark", "cervantes", "retro", "hud"],
+    "temasDisponibles": ["typora", "github-light", "hud", "retro", "github-dark", "github-sepia"],
     "mostrarLigadurasFuentes": false,
     "devMode": true,
     "permitirCodigoFuente": true,
